@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#00a64a" />
+    <title>OPIc VOCABULARY</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <h1>OPIc VOCABULARY</h1>
+          <p>랜덤 학습</p>
+        </div>
+        <span class="level">IL~IM1</span>
+      </header>
+
+      <section class="progress-section" aria-label="학습 진행률">
+        <div class="progress-meta">
+          <strong id="category">불러오는 중</strong>
+          <span id="position">0/600</span>
+        </div>
+        <div class="progress-track"><div id="progressBar" class="progress-fill"></div></div>
+      </section>
+
+      <section id="card" class="word-card is-hidden" tabindex="0" role="button" aria-label="카드를 눌러 뜻과 예문 보기">
+        <p id="partOfSpeech" class="part-of-speech"></p>
+        <h2 id="word"></h2>
+        <div class="answer-area" aria-live="polite">
+          <p id="pronunciation" class="pronunciation"></p>
+          <p id="meaning" class="meaning"></p>
+          <div class="example-block">
+            <p id="example" class="example"></p>
+            <p id="translation" class="translation"></p>
+          </div>
+        </div>
+        <p class="tap-hint"><span class="hidden-copy">카드를 터치하면 뜻과 예문이 나옵니다.</span><span class="visible-copy">카드를 다시 터치하면 답을 숨깁니다.</span></p>
+      </section>
+
+      <section class="study-actions" aria-label="암기 상태 설정">
+        <button id="reviewBtn" class="review-button" type="button">↻ 다시 암기</button>
+        <button id="completeBtn" class="complete-button" type="button">✓ 암기 완료</button>
+      </section>
+
+      <footer class="controls">
+        <button id="prevBtn" class="nav-button" type="button">‹ 이전</button>
+        <span id="completedCount" class="completed-count">암기 완료 0/600</span>
+        <button id="nextBtn" class="nav-button" type="button">다음 ›</button>
+      </footer>
+
+      <section class="utility-actions" aria-label="학습 관리">
+        <button id="reshuffleBtn" type="button">다시 섞기</button>
+        <button id="resetBtn" type="button">학습 기록 초기화</button>
+      </section>
+    </main>
+    <script src="app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+:root { --green:#00a64a; --green-dark:#008a3d; --ink:#1b1b1b; --muted:#747474; --line:#dfdfdf; --soft:#f7f7f7; }
+* { box-sizing:border-box; }
+html, body { margin:0; min-width:0; background:#fff; color:var(--ink); font-family:Arial, "Noto Sans KR", sans-serif; }
+body { min-height:100dvh; padding:10px; }
+button { font:inherit; cursor:pointer; touch-action:manipulation; }
+.app-shell { width:min(100%, 690px); min-height:calc(100dvh - 20px); margin:0 auto; padding:18px 14px 16px; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+.topbar, .progress-meta, .controls, .study-actions { display:flex; align-items:center; }
+.topbar { justify-content:space-between; gap:16px; }
+h1 { margin:0; font-size:1.08rem; letter-spacing:-.03em; }
+.topbar p { margin:12px 0 0; font-size:.92rem; font-weight:700; }
+.level { flex:0 0 auto; padding:4px 7px; border-radius:7px; background:#e3f2ff; color:#1686cd; font-size:.78rem; font-weight:700; }
+.progress-section { margin-top:12px; }
+.progress-meta { justify-content:space-between; gap:12px; font-size:.88rem; }
+.progress-meta span { color:#666; white-space:nowrap; }
+.progress-track { height:7px; margin-top:12px; overflow:hidden; border-radius:999px; background:#e8eee9; }
+.progress-fill { width:0; height:100%; border-radius:inherit; background:#42a67e; transition:width .25s ease; }
+.word-card { min-height:345px; margin-top:18px; padding:30px 18px 16px; border-radius:12px; background:#fdfdfd; text-align:center; outline:none; user-select:none; -webkit-tap-highlight-color:transparent; transition:transform .2s ease, opacity .2s ease; }
+.word-card:focus-visible { box-shadow:0 0 0 3px #b9e7cd; }
+.word-card.slide-next { animation:slideNext .24s ease; }
+.word-card.slide-prev { animation:slidePrev .24s ease; }
+@keyframes slideNext { from { opacity:.25; transform:translateX(24px); } to { opacity:1; transform:translateX(0); } }
+@keyframes slidePrev { from { opacity:.25; transform:translateX(-24px); } to { opacity:1; transform:translateX(0); } }
+.part-of-speech { min-height:20px; margin:0; color:#707070; font-size:.86rem; letter-spacing:.02em; }
+h2 { margin:13px 0 0; font-size:2rem; line-height:1.1; letter-spacing:-.03em; word-break:break-word; }
+.answer-area { min-height:187px; padding-top:12px; }
+.pronunciation { min-height:23px; margin:0; color:#707070; font-size:1rem; }
+.meaning { min-height:38px; margin:8px 0 0; font-size:1.36rem; font-weight:800; line-height:1.35; word-break:keep-all; }
+.example-block { min-height:92px; margin-top:18px; padding-top:21px; border-top:1px solid var(--line); }
+.example, .translation { margin:0; line-height:1.55; }
+.example { font-size:.95rem; }
+.translation { margin-top:5px; color:#777; font-size:.88rem; word-break:keep-all; }
+.is-hidden .answer-area { visibility:hidden; }
+.tap-hint { min-height:20px; margin:2px 0 0; color:#888; font-size:.79rem; }
+.visible-copy { display:none; }
+.is-hidden .hidden-copy { display:inline; }
+.is-hidden .visible-copy { display:none; }
+.word-card:not(.is-hidden) .hidden-copy { display:none; }
+.word-card:not(.is-hidden) .visible-copy { display:inline; }
+.study-actions { gap:8px; margin-top:16px; }
+.study-actions button { min-height:47px; flex:1; border-radius:999px; font-size:.95rem; font-weight:700; }
+.review-button { border:1px solid #d9d9d9; background:#fff; color:#666; }
+.complete-button { border:1px solid var(--green); background:var(--green); color:#fff; }
+.complete-button:active { background:var(--green-dark); }
+.controls { justify-content:space-between; gap:8px; margin-top:15px; }
+.nav-button { min-width:66px; padding:9px 0; border:0; background:transparent; color:#333; font-size:.9rem; }
+.nav-button:disabled { color:#b8b8b8; cursor:default; }
+.completed-count { flex:1; color:#777; text-align:center; font-size:.85rem; white-space:nowrap; }
+.utility-actions { display:flex; justify-content:center; gap:13px; margin-top:13px; }
+.utility-actions button { border:0; background:transparent; color:#777; padding:6px 4px; font-size:.76rem; text-decoration:underline; text-underline-offset:3px; }
+@media (max-width:390px) { body { padding:0; } .app-shell { min-height:100dvh; border:0; border-radius:0; padding:20px 14px 14px; } .word-card { min-height:330px; padding-inline:14px; } h2 { font-size:1.82rem; } .study-actions button { font-size:.88rem; } }
+@media (min-width:700px) { body { padding:28px; } .app-shell { min-height:0; padding:20px 28px; } .word-card { min-height:360px; padding-top:38px; } }
