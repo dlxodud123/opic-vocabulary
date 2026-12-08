@@ -113,7 +113,7 @@ function bindEvents() {
 
 async function start() {
   try {
-    let response = await fetch('./data/words.json');    if (!response.ok) response = await fetch('./words.json');    if (!response.ok) throw new Error('단어 데이터 파일을 찾을 수 없습니다.');
+    let response = await fetch('./words.json');    if (!response.ok) response = await fetch('./data/words.json');    if (!response.ok) throw new Error('단어 데이터 파일을 찾을 수 없습니다.');
     words = await response.json();
     const uniqueIds = new Set(words.map((word) => word.id));
     if (words.length !== 600 || uniqueIds.size !== 600) throw new Error('단어 데이터 검증에 실패했습니다.');
