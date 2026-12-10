@@ -1,4 +1,5 @@
 const STORAGE_KEY = 'opic-vocabulary-state-v1';
+const WORD_COUNT = 305;
 let words = [];
 let state = null;
 let revealed = false;
@@ -20,18 +21,20 @@ function newState() {
   return { order: shuffle(words.map((word) => word.id)), index: 0, completed: [], review: [] };
 }
 
-function validState(candidate) {
-  const ids = new Set(words.map((word) => word.id));
-  return candidate && Array.isArray(candidate.order) && candidate.order.length === words.length &&
-    new Set(candidate.order).size === words.length && candidate.order.every((id) => ids.has(id)) &&
-    Number.isInteger(candidate.index) && candidate.index >= 0 && candidate.index < words.length &&
-    Array.isArray(candidate.completed) && Array.isArray(candidate.review);
-}
-
 function loadState() {
   try {
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
-    state = validState(saved) ? saved : newState();
+    if (!saved || !Array.isArray(saved.order)) throw new Error('No saved state');
+    const validIds = new Set(words.map((word) => word.id));
+    const retainedOrder = [...new Set(saved.order.filter((id) => validIds.has(id)))];
+    const missingIds = shuffle(words.map((word) => word.id).filter((id) => !retainedOrder.includes(id)));
+    const currentId = Number.isInteger(saved.index) ? saved.order.slice(Math.max(0, saved.index)).find((id) => validIds.has(id)) : null;
+    state = {
+      order: [...retainedOrder, ...missingIds],
+      index: Math.max(0, retainedOrder.indexOf(currentId)),
+      completed: Array.isArray(saved.completed) ? saved.completed : [],
+      review: Array.isArray(saved.review) ? saved.review : [],
+    };
   } catch { state = newState(); }
   state.completed = [...new Set(state.completed)].filter((id) => state.order.includes(id));
   state.review = [...new Set(state.review)].filter((id) => state.order.includes(id) && !state.completed.includes(id));
@@ -113,10 +116,16 @@ function bindEvents() {
 
 async function start() {
   try {
-    let response = await fetch('./words.json');    if (!response.ok) response = await fetch('./data/words.json');    if (!response.ok) throw new Error('단어 데이터 파일을 찾을 수 없습니다.');
+    // GitHub's browser uploader stores selected files at repository root.
+    // Read that published location first, then use the local development path.
+    let response = await fetch('./words.json');
+    if (!response.ok || !response.headers.get('content-type')?.includes('application/json')) {
+      response = await fetch('./data/words.json');
+    }
+    if (!response.ok) throw new Error('단어 데이터 파일을 찾을 수 없습니다.');
     words = await response.json();
     const uniqueIds = new Set(words.map((word) => word.id));
-    if (words.length !== 600 || uniqueIds.size !== 600) throw new Error('단어 데이터 검증에 실패했습니다.');
+    if (words.length !== WORD_COUNT || uniqueIds.size !== WORD_COUNT) throw new Error('단어 데이터 검증에 실패했습니다.');
     loadState(); saveState(); bindEvents(); render();
   } catch (error) {
     els.card.classList.remove('is-hidden');
