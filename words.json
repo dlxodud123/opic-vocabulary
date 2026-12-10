@@ -620,106 +620,6 @@
     "translation": "특히 봄을 좋아한다."
   },
   {
-    "id": 358,
-    "category": "부사 및 접속사",
-    "partOfSpeech": "부사",
-    "word": "slowly",
-    "pronunciation": "슬로울리",
-    "meaning": "천천히",
-    "example": "Please speak slowly.",
-    "translation": "천천히 말해 주세요."
-  },
-  {
-    "id": 359,
-    "category": "부사 및 접속사",
-    "partOfSpeech": "부사",
-    "word": "carefully",
-    "pronunciation": "케어풀리",
-    "meaning": "조심스럽게",
-    "example": "I drive carefully.",
-    "translation": "조심해서 운전한다."
-  },
-  {
-    "id": 360,
-    "category": "부사 및 접속사",
-    "partOfSpeech": "부사",
-    "word": "well",
-    "pronunciation": "웰",
-    "meaning": "잘",
-    "example": "I sleep well.",
-    "translation": "잠을 잘 잔다."
-  },
-  {
-    "id": 361,
-    "category": "부사 및 접속사",
-    "partOfSpeech": "부사",
-    "word": "easily",
-    "pronunciation": "이즐리",
-    "meaning": "쉽게",
-    "example": "I can find it easily.",
-    "translation": "쉽게 찾을 수 있다."
-  },
-  {
-    "id": 362,
-    "category": "부사 및 접속사",
-    "partOfSpeech": "부사",
-    "word": "suddenly",
-    "pronunciation": "서든리",
-    "meaning": "갑자기",
-    "example": "It suddenly started raining.",
-    "translation": "갑자기 비가 내리기 시작했다."
-  },
-  {
-    "id": 363,
-    "category": "부사 및 접속사",
-    "partOfSpeech": "부사",
-    "word": "finally",
-    "pronunciation": "파이널리",
-    "meaning": "마침내",
-    "example": "I finally finished my work.",
-    "translation": "마침내 일을 끝냈다."
-  },
-  {
-    "id": 364,
-    "category": "부사 및 접속사",
-    "partOfSpeech": "접속사",
-    "word": "and",
-    "pronunciation": "앤드",
-    "meaning": "그리고",
-    "example": "I like coffee and tea.",
-    "translation": "커피와 차를 좋아한다."
-  },
-  {
-    "id": 365,
-    "category": "부사 및 접속사",
-    "partOfSpeech": "접속사",
-    "word": "but",
-    "pronunciation": "벗",
-    "meaning": "하지만",
-    "example": "I like sports, but I am busy.",
-    "translation": "스포츠를 좋아하지만 바쁘다."
-  },
-  {
-    "id": 366,
-    "category": "부사 및 접속사",
-    "partOfSpeech": "접속사",
-    "word": "because",
-    "pronunciation": "비커즈",
-    "meaning": "왜냐하면",
-    "example": "I stay home because I am tired.",
-    "translation": "피곤해서 집에 있는다."
-  },
-  {
-    "id": 367,
-    "category": "부사 및 접속사",
-    "partOfSpeech": "접속사",
-    "word": "so",
-    "pronunciation": "소우",
-    "meaning": "그래서",
-    "example": "It rained, so I stayed home.",
-    "translation": "비가 와서 집에 있었다."
-  },
-  {
     "id": 368,
     "category": "부사 및 접속사",
     "partOfSpeech": "접속사",
@@ -728,26 +628,6 @@
     "meaning": "비록 ~지만",
     "example": "Although it was cold, I went out.",
     "translation": "추웠지만 외출했다."
-  },
-  {
-    "id": 369,
-    "category": "부사 및 접속사",
-    "partOfSpeech": "접속사",
-    "word": "if",
-    "pronunciation": "이프",
-    "meaning": "만약",
-    "example": "If it rains, I will stay home.",
-    "translation": "비가 오면 집에 있을 것이다."
-  },
-  {
-    "id": 370,
-    "category": "부사 및 접속사",
-    "partOfSpeech": "접속사",
-    "word": "while",
-    "pronunciation": "와일",
-    "meaning": "~하는 동안",
-    "example": "I listen to music while I cook.",
-    "translation": "요리하는 동안 음악을 듣는다."
   },
   {
     "id": 371,
@@ -778,26 +658,6 @@
     "meaning": "비교하다",
     "example": "Compare the two places.",
     "translation": "두 장소를 비교해 주세요."
-  },
-  {
-    "id": 374,
-    "category": "시험 질문 관련 단어",
-    "partOfSpeech": "동사",
-    "word": "suggest",
-    "pronunciation": "서제스트",
-    "meaning": "제안하다",
-    "example": "Can you suggest another time?",
-    "translation": "다른 시간을 제안해 주세요."
-  },
-  {
-    "id": 375,
-    "category": "시험 질문 관련 단어",
-    "partOfSpeech": "동사",
-    "word": "introduce",
-    "pronunciation": "인트러듀스",
-    "meaning": "소개하다",
-    "example": "Please introduce yourself.",
-    "translation": "자기소개를 해 주세요."
   },
   {
     "id": 376,
@@ -840,16 +700,6 @@
     "translation": "호텔에 있다고 상상해 보세요."
   },
   {
-    "id": 380,
-    "category": "시험 질문 관련 단어",
-    "partOfSpeech": "동사",
-    "word": "happen",
-    "pronunciation": "해픈",
-    "meaning": "일어나다",
-    "example": "What happened during your trip?",
-    "translation": "여행 중 무슨 일이 있었나요?"
-  },
-  {
     "id": 381,
     "category": "시험 질문 관련 단어",
     "partOfSpeech": "명사",
@@ -870,16 +720,6 @@
     "translation": "일상 습관은 무엇인가요?"
   },
   {
-    "id": 383,
-    "category": "시험 질문 관련 단어",
-    "partOfSpeech": "명사",
-    "word": "difference",
-    "pronunciation": "디퍼런스",
-    "meaning": "차이",
-    "example": "What is the difference?",
-    "translation": "차이점은 무엇인가요?"
-  },
-  {
     "id": 384,
     "category": "시험 질문 관련 단어",
     "partOfSpeech": "명사",
@@ -890,16 +730,6 @@
     "translation": "두 가지의 공통점을 설명해 주세요."
   },
   {
-    "id": 385,
-    "category": "시험 질문 관련 단어",
-    "partOfSpeech": "명사",
-    "word": "situation",
-    "pronunciation": "시추에이션",
-    "meaning": "상황",
-    "example": "How did you handle the situation?",
-    "translation": "그 상황을 어떻게 처리했나요?"
-  },
-  {
     "id": 386,
     "category": "시험 질문 관련 단어",
     "partOfSpeech": "명사",
@@ -908,36 +738,6 @@
     "meaning": "대안",
     "example": "Can you offer an alternative?",
     "translation": "대안을 제시할 수 있나요?"
-  },
-  {
-    "id": 387,
-    "category": "시험 질문 관련 단어",
-    "partOfSpeech": "명사",
-    "word": "detail",
-    "pronunciation": "디테일",
-    "meaning": "세부 사항",
-    "example": "Give me more details.",
-    "translation": "세부 사항을 더 알려 주세요."
-  },
-  {
-    "id": 388,
-    "category": "시험 질문 관련 단어",
-    "partOfSpeech": "명사",
-    "word": "example",
-    "pronunciation": "이그잼플",
-    "meaning": "예시",
-    "example": "Can you give an example?",
-    "translation": "예를 들어 줄 수 있나요?"
-  },
-  {
-    "id": 389,
-    "category": "시험 질문 관련 단어",
-    "partOfSpeech": "명사",
-    "word": "activity",
-    "pronunciation": "액티비티",
-    "meaning": "활동",
-    "example": "What activities do you enjoy?",
-    "translation": "어떤 활동을 즐기나요?"
   },
   {
     "id": 390,
@@ -990,106 +790,6 @@
     "translation": "현재 집을 설명해 주세요."
   },
   {
-    "id": 395,
-    "category": "시험 질문 관련 단어",
-    "partOfSpeech": "형용사",
-    "word": "original",
-    "pronunciation": "어리지널",
-    "meaning": "원래의",
-    "example": "What was your original plan?",
-    "translation": "원래 계획은 무엇이었나요?"
-  },
-  {
-    "id": 396,
-    "category": "시험 질문 관련 단어",
-    "partOfSpeech": "의문사",
-    "word": "what",
-    "pronunciation": "왓",
-    "meaning": "무엇",
-    "example": "What do you like?",
-    "translation": "무엇을 좋아하나요?"
-  },
-  {
-    "id": 397,
-    "category": "시험 질문 관련 단어",
-    "partOfSpeech": "의문사",
-    "word": "where",
-    "pronunciation": "웨어",
-    "meaning": "어디",
-    "example": "Where do you live?",
-    "translation": "어디에 사나요?"
-  },
-  {
-    "id": 398,
-    "category": "시험 질문 관련 단어",
-    "partOfSpeech": "의문사",
-    "word": "when",
-    "pronunciation": "웬",
-    "meaning": "언제",
-    "example": "When do you exercise?",
-    "translation": "언제 운동하나요?"
-  },
-  {
-    "id": 399,
-    "category": "시험 질문 관련 단어",
-    "partOfSpeech": "의문사",
-    "word": "why",
-    "pronunciation": "와이",
-    "meaning": "왜",
-    "example": "Why do you like music?",
-    "translation": "왜 음악을 좋아하나요?"
-  },
-  {
-    "id": 400,
-    "category": "시험 질문 관련 단어",
-    "partOfSpeech": "의문사",
-    "word": "how",
-    "pronunciation": "하우",
-    "meaning": "어떻게",
-    "example": "How do you get to work?",
-    "translation": "어떻게 출근하나요?"
-  },
-  {
-    "id": 401,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "apartment",
-    "pronunciation": "어파트먼트",
-    "meaning": "아파트",
-    "example": "I live in an apartment.",
-    "translation": "아파트에 산다."
-  },
-  {
-    "id": 402,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "bedroom",
-    "pronunciation": "베드룸",
-    "meaning": "침실",
-    "example": "My bedroom is bright.",
-    "translation": "침실이 밝다."
-  },
-  {
-    "id": 403,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "bathroom",
-    "pronunciation": "배쓰룸",
-    "meaning": "욕실",
-    "example": "The bathroom is next to my room.",
-    "translation": "욕실은 내 방 옆에 있다."
-  },
-  {
-    "id": 404,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "kitchen",
-    "pronunciation": "키친",
-    "meaning": "주방",
-    "example": "I cook in the kitchen.",
-    "translation": "주방에서 요리한다."
-  },
-  {
     "id": 405,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -1100,36 +800,6 @@
     "translation": "발코니에서 식물을 키운다."
   },
   {
-    "id": 406,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "sofa",
-    "pronunciation": "소우퍼",
-    "meaning": "소파",
-    "example": "I sit on the sofa after work.",
-    "translation": "퇴근 후 소파에 앉는다."
-  },
-  {
-    "id": 407,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "shelf",
-    "pronunciation": "셸프",
-    "meaning": "선반",
-    "example": "There are books on the shelf.",
-    "translation": "선반에 책이 있다."
-  },
-  {
-    "id": 408,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "closet",
-    "pronunciation": "클라짓",
-    "meaning": "옷장",
-    "example": "My clothes are in the closet.",
-    "translation": "옷은 옷장에 있다."
-  },
-  {
     "id": 409,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -1138,16 +808,6 @@
     "meaning": "가구",
     "example": "I bought new furniture.",
     "translation": "새 가구를 샀다."
-  },
-  {
-    "id": 410,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "refrigerator",
-    "pronunciation": "리프리저레이터",
-    "meaning": "냉장고",
-    "example": "The refrigerator is in the kitchen.",
-    "translation": "냉장고는 주방에 있다."
   },
   {
     "id": 411,
@@ -1180,16 +840,6 @@
     "translation": "진공청소기를 사용한다."
   },
   {
-    "id": 414,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "air conditioner",
-    "pronunciation": "에어 컨디셔너",
-    "meaning": "에어컨",
-    "example": "I turn on the air conditioner in summer.",
-    "translation": "여름에 에어컨을 켠다."
-  },
-  {
     "id": 415,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -1210,26 +860,6 @@
     "translation": "이웃은 매우 친근하다."
   },
   {
-    "id": 417,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "building",
-    "pronunciation": "빌딩",
-    "meaning": "건물",
-    "example": "I live in this building.",
-    "translation": "이 건물에 산다."
-  },
-  {
-    "id": 418,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "elevator",
-    "pronunciation": "엘리베이터",
-    "meaning": "엘리베이터",
-    "example": "I take the elevator to my room.",
-    "translation": "엘리베이터를 타고 방으로 간다."
-  },
-  {
     "id": 419,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -1248,46 +878,6 @@
     "meaning": "임대료",
     "example": "The rent is expensive.",
     "translation": "임대료가 비싸다."
-  },
-  {
-    "id": 421,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "campus",
-    "pronunciation": "캠퍼스",
-    "meaning": "캠퍼스",
-    "example": "My campus is large.",
-    "translation": "학교 캠퍼스가 크다."
-  },
-  {
-    "id": 422,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "classroom",
-    "pronunciation": "클래스룸",
-    "meaning": "교실",
-    "example": "The classroom is on the second floor.",
-    "translation": "교실은 2층에 있다."
-  },
-  {
-    "id": 423,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "subject",
-    "pronunciation": "서브젝트",
-    "meaning": "과목",
-    "example": "Math was my favorite subject.",
-    "translation": "수학은 가장 좋아하던 과목이었다."
-  },
-  {
-    "id": 424,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "homework",
-    "pronunciation": "홈워크",
-    "meaning": "숙제",
-    "example": "I finished my homework.",
-    "translation": "숙제를 끝냈다."
   },
   {
     "id": 425,
@@ -1380,16 +970,6 @@
     "translation": "10시에 회의가 있다."
   },
   {
-    "id": 434,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "project",
-    "pronunciation": "프라젝트",
-    "meaning": "프로젝트",
-    "example": "I am working on a project.",
-    "translation": "프로젝트를 진행 중이다."
-  },
-  {
     "id": 435,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -1430,16 +1010,6 @@
     "translation": "직장에서 고객을 돕는다."
   },
   {
-    "id": 439,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "software",
-    "pronunciation": "소프트웨어",
-    "meaning": "소프트웨어",
-    "example": "I develop software.",
-    "translation": "소프트웨어를 개발한다."
-  },
-  {
     "id": 440,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -1448,26 +1018,6 @@
     "meaning": "급여",
     "example": "I save part of my salary.",
     "translation": "급여 일부를 저축한다."
-  },
-  {
-    "id": 441,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "theater",
-    "pronunciation": "씨어터",
-    "meaning": "극장",
-    "example": "I go to the theater with friends.",
-    "translation": "친구들과 극장에 간다."
-  },
-  {
-    "id": 442,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "actor",
-    "pronunciation": "액터",
-    "meaning": "배우",
-    "example": "He is my favorite actor.",
-    "translation": "그는 내가 가장 좋아하는 배우다."
   },
   {
     "id": 443,
@@ -1500,36 +1050,6 @@
     "translation": "코미디가 가장 좋아하는 장르다."
   },
   {
-    "id": 446,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "comedy",
-    "pronunciation": "카머디",
-    "meaning": "코미디",
-    "example": "I watched a comedy last night.",
-    "translation": "어젯밤 코미디 영화를 봤다."
-  },
-  {
-    "id": 447,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "action",
-    "pronunciation": "액션",
-    "meaning": "액션, 행동",
-    "example": "I like action movies.",
-    "translation": "액션 영화를 좋아한다."
-  },
-  {
-    "id": 448,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "scene",
-    "pronunciation": "씬",
-    "meaning": "장면",
-    "example": "I remember the last scene.",
-    "translation": "마지막 장면이 기억난다."
-  },
-  {
     "id": 449,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -1560,36 +1080,6 @@
     "translation": "TV 시리즈를 봤다."
   },
   {
-    "id": 452,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "singer",
-    "pronunciation": "싱어",
-    "meaning": "가수",
-    "example": "My favorite singer is Korean.",
-    "translation": "가장 좋아하는 가수는 한국인이다."
-  },
-  {
-    "id": 453,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "band",
-    "pronunciation": "밴드",
-    "meaning": "밴드",
-    "example": "I saw a band last weekend.",
-    "translation": "지난 주말 밴드 공연을 봤다."
-  },
-  {
-    "id": 454,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "concert",
-    "pronunciation": "칸서트",
-    "meaning": "콘서트",
-    "example": "I went to a concert.",
-    "translation": "콘서트에 갔다."
-  },
-  {
     "id": 455,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -1600,26 +1090,6 @@
     "translation": "이 노래의 가사가 좋다."
   },
   {
-    "id": 456,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "album",
-    "pronunciation": "앨범",
-    "meaning": "앨범",
-    "example": "I bought their new album.",
-    "translation": "그들의 새 앨범을 샀다."
-  },
-  {
-    "id": 457,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "headphones",
-    "pronunciation": "헤드폰즈",
-    "meaning": "헤드폰",
-    "example": "I wear headphones on the bus.",
-    "translation": "버스에서 헤드폰을 착용한다."
-  },
-  {
     "id": 458,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -1628,16 +1098,6 @@
     "meaning": "게시물",
     "example": "I shared a post online.",
     "translation": "온라인에 게시물을 공유했다."
-  },
-  {
-    "id": 459,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "comment",
-    "pronunciation": "카멘트",
-    "meaning": "댓글",
-    "example": "I left a comment.",
-    "translation": "댓글을 남겼다."
   },
   {
     "id": 460,
@@ -1680,36 +1140,6 @@
     "translation": "환불을 요청했다."
   },
   {
-    "id": 464,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "size",
-    "pronunciation": "사이즈",
-    "meaning": "크기",
-    "example": "Do you have this size?",
-    "translation": "이 사이즈가 있나요?"
-  },
-  {
-    "id": 465,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "brand",
-    "pronunciation": "브랜드",
-    "meaning": "브랜드",
-    "example": "I like this brand.",
-    "translation": "이 브랜드를 좋아한다."
-  },
-  {
-    "id": 466,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "product",
-    "pronunciation": "프라덕트",
-    "meaning": "제품",
-    "example": "This product is useful.",
-    "translation": "이 제품은 유용하다."
-  },
-  {
     "id": 467,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -1718,46 +1148,6 @@
     "meaning": "계산원",
     "example": "I paid the cashier.",
     "translation": "계산원에게 돈을 냈다."
-  },
-  {
-    "id": 468,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "shopping mall",
-    "pronunciation": "쇼핑 몰",
-    "meaning": "쇼핑몰",
-    "example": "I went to a shopping mall.",
-    "translation": "쇼핑몰에 갔다."
-  },
-  {
-    "id": 469,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "menu",
-    "pronunciation": "메뉴",
-    "meaning": "메뉴",
-    "example": "Can I see the menu?",
-    "translation": "메뉴를 볼 수 있나요?"
-  },
-  {
-    "id": 470,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "restaurant",
-    "pronunciation": "레스터란트",
-    "meaning": "식당",
-    "example": "I know a nice restaurant.",
-    "translation": "좋은 식당을 안다."
-  },
-  {
-    "id": 471,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "cafe",
-    "pronunciation": "캐페이",
-    "meaning": "카페",
-    "example": "I study at a cafe.",
-    "translation": "카페에서 공부한다."
   },
   {
     "id": 472,
@@ -1770,16 +1160,6 @@
     "translation": "차가운 음료를 주문했다."
   },
   {
-    "id": 473,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "dessert",
-    "pronunciation": "디저트",
-    "meaning": "후식",
-    "example": "We had dessert after dinner.",
-    "translation": "저녁 후 후식을 먹었다."
-  },
-  {
     "id": 474,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -1788,26 +1168,6 @@
     "meaning": "남성 종업원",
     "example": "The waiter brought the menu.",
     "translation": "종업원이 메뉴를 가져다줬다."
-  },
-  {
-    "id": 475,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "bill",
-    "pronunciation": "빌",
-    "meaning": "계산서",
-    "example": "Can I have the bill?",
-    "translation": "계산서를 주시겠어요?"
-  },
-  {
-    "id": 476,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "service",
-    "pronunciation": "서비스",
-    "meaning": "서비스",
-    "example": "The service was excellent.",
-    "translation": "서비스가 훌륭했다."
   },
   {
     "id": 477,
@@ -1838,26 +1198,6 @@
     "meaning": "재료",
     "example": "I need fresh ingredients.",
     "translation": "신선한 재료가 필요하다."
-  },
-  {
-    "id": 480,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "recipe",
-    "pronunciation": "레서피",
-    "meaning": "조리법",
-    "example": "I found a simple recipe.",
-    "translation": "간단한 조리법을 찾았다."
-  },
-  {
-    "id": 481,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "gym",
-    "pronunciation": "짐",
-    "meaning": "헬스장",
-    "example": "I go to the gym after work.",
-    "translation": "퇴근 후 헬스장에 간다."
   },
   {
     "id": 482,
@@ -1900,76 +1240,6 @@
     "translation": "헬스장에서 아령을 사용한다."
   },
   {
-    "id": 486,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "soccer",
-    "pronunciation": "사커",
-    "meaning": "축구",
-    "example": "I play soccer on Sundays.",
-    "translation": "일요일에 축구를 한다."
-  },
-  {
-    "id": 487,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "baseball",
-    "pronunciation": "베이스볼",
-    "meaning": "야구",
-    "example": "I watch baseball with my father.",
-    "translation": "아버지와 야구를 본다."
-  },
-  {
-    "id": 488,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "basketball",
-    "pronunciation": "배스킷볼",
-    "meaning": "농구",
-    "example": "I play basketball at school.",
-    "translation": "학교에서 농구를 한다."
-  },
-  {
-    "id": 489,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "tennis",
-    "pronunciation": "테니스",
-    "meaning": "테니스",
-    "example": "I started playing tennis last year.",
-    "translation": "작년에 테니스를 시작했다."
-  },
-  {
-    "id": 490,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "swimming pool",
-    "pronunciation": "스위밍 풀",
-    "meaning": "수영장",
-    "example": "There is a swimming pool nearby.",
-    "translation": "근처에 수영장이 있다."
-  },
-  {
-    "id": 491,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "bicycle",
-    "pronunciation": "바이시클",
-    "meaning": "자전거",
-    "example": "I bought a bicycle.",
-    "translation": "자전거를 샀다."
-  },
-  {
-    "id": 492,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "helmet",
-    "pronunciation": "헬멧",
-    "meaning": "헬멧",
-    "example": "I wear a helmet when cycling.",
-    "translation": "자전거를 탈 때 헬멧을 쓴다."
-  },
-  {
     "id": 493,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -1978,46 +1248,6 @@
     "meaning": "산책로, 등산로",
     "example": "We walked along the trail.",
     "translation": "산책로를 따라 걸었다."
-  },
-  {
-    "id": 494,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "bench",
-    "pronunciation": "벤치",
-    "meaning": "벤치",
-    "example": "I sat on a bench in the park.",
-    "translation": "공원 벤치에 앉았다."
-  },
-  {
-    "id": 495,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "picnic",
-    "pronunciation": "피크닉",
-    "meaning": "소풍",
-    "example": "We had a picnic last Sunday.",
-    "translation": "지난 일요일 소풍을 갔다."
-  },
-  {
-    "id": 496,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "tent",
-    "pronunciation": "텐트",
-    "meaning": "텐트",
-    "example": "We slept in a tent.",
-    "translation": "텐트에서 잤다."
-  },
-  {
-    "id": 497,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "campfire",
-    "pronunciation": "캠프파이어",
-    "meaning": "모닥불",
-    "example": "We sat around the campfire.",
-    "translation": "모닥불 주변에 앉았다."
   },
   {
     "id": 498,
@@ -2100,16 +1330,6 @@
     "translation": "여행 가방을 쌌다."
   },
   {
-    "id": 506,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "ticket",
-    "pronunciation": "티킷",
-    "meaning": "표",
-    "example": "I bought a train ticket.",
-    "translation": "기차표를 샀다."
-  },
-  {
     "id": 507,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -2118,46 +1338,6 @@
     "meaning": "목적지",
     "example": "Japan is my favorite destination.",
     "translation": "일본은 가장 좋아하는 여행지다."
-  },
-  {
-    "id": 508,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "trip",
-    "pronunciation": "트립",
-    "meaning": "여행",
-    "example": "I enjoyed my trip.",
-    "translation": "여행이 즐거웠다."
-  },
-  {
-    "id": 509,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "vacation",
-    "pronunciation": "베이케이션",
-    "meaning": "휴가",
-    "example": "I went abroad on vacation.",
-    "translation": "휴가 때 해외에 갔다."
-  },
-  {
-    "id": 510,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "tour",
-    "pronunciation": "투어",
-    "meaning": "관광, 투어",
-    "example": "We joined a city tour.",
-    "translation": "시내 관광에 참여했다."
-  },
-  {
-    "id": 511,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "hotel",
-    "pronunciation": "호우텔",
-    "meaning": "호텔",
-    "example": "We stayed at a hotel.",
-    "translation": "호텔에 머물렀다."
   },
   {
     "id": 512,
@@ -2180,46 +1360,6 @@
     "translation": "접수처에 물어봤다."
   },
   {
-    "id": 514,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "check-in",
-    "pronunciation": "체크인",
-    "meaning": "체크인, 입실",
-    "example": "What time is check-in?",
-    "translation": "체크인은 몇 시인가요?"
-  },
-  {
-    "id": 515,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "station",
-    "pronunciation": "스테이션",
-    "meaning": "역",
-    "example": "I met my friend at the station.",
-    "translation": "역에서 친구를 만났다."
-  },
-  {
-    "id": 516,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "subway",
-    "pronunciation": "서브웨이",
-    "meaning": "지하철",
-    "example": "I take the subway to work.",
-    "translation": "지하철로 출근한다."
-  },
-  {
-    "id": 517,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "traffic",
-    "pronunciation": "트래픽",
-    "meaning": "교통, 교통량",
-    "example": "Traffic was heavy this morning.",
-    "translation": "오늘 아침 교통이 혼잡했다."
-  },
-  {
     "id": 518,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -2240,16 +1380,6 @@
     "translation": "승강장에서 기다렸다."
   },
   {
-    "id": 520,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "map",
-    "pronunciation": "맵",
-    "meaning": "지도",
-    "example": "I used a map to find the hotel.",
-    "translation": "지도를 이용해 호텔을 찾았다."
-  },
-  {
     "id": 521,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -2258,26 +1388,6 @@
     "meaning": "세탁물, 빨래",
     "example": "I do laundry on Saturdays.",
     "translation": "토요일에 빨래한다."
-  },
-  {
-    "id": 522,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "dish",
-    "pronunciation": "디시",
-    "meaning": "접시",
-    "example": "I wash the dishes after dinner.",
-    "translation": "저녁 후 설거지한다."
-  },
-  {
-    "id": 523,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "trash",
-    "pronunciation": "트래시",
-    "meaning": "쓰레기",
-    "example": "I take out the trash.",
-    "translation": "쓰레기를 내다 버린다."
   },
   {
     "id": 524,
@@ -2300,16 +1410,6 @@
     "translation": "폐기물을 줄이려고 한다."
   },
   {
-    "id": 526,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "plastic",
-    "pronunciation": "플래스틱",
-    "meaning": "플라스틱",
-    "example": "I separate plastic from paper.",
-    "translation": "플라스틱을 종이와 분리한다."
-  },
-  {
     "id": 527,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -2330,26 +1430,6 @@
     "translation": "이 캔은 금속으로 만들어졌다."
   },
   {
-    "id": 529,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "bottle",
-    "pronunciation": "바틀",
-    "meaning": "병",
-    "example": "I reuse this bottle.",
-    "translation": "이 병을 재사용한다."
-  },
-  {
-    "id": 530,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "can",
-    "pronunciation": "캔",
-    "meaning": "캔, 통조림",
-    "example": "I put the can in the recycling bin.",
-    "translation": "캔을 재활용 수거함에 넣는다."
-  },
-  {
     "id": 531,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -2360,16 +1440,6 @@
     "translation": "밖에 재활용 수거함이 있다."
   },
   {
-    "id": 532,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "environment",
-    "pronunciation": "인바이런먼트",
-    "meaning": "환경",
-    "example": "Recycling helps the environment.",
-    "translation": "재활용은 환경에 도움이 된다."
-  },
-  {
     "id": 533,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -2378,36 +1448,6 @@
     "meaning": "오염",
     "example": "Air pollution is a problem.",
     "translation": "대기 오염은 문제다."
-  },
-  {
-    "id": 534,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "electricity",
-    "pronunciation": "일렉트리서티",
-    "meaning": "전기",
-    "example": "I try to save electricity.",
-    "translation": "전기를 아끼려고 한다."
-  },
-  {
-    "id": 535,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "soap",
-    "pronunciation": "소우프",
-    "meaning": "비누",
-    "example": "I wash my hands with soap.",
-    "translation": "비누로 손을 씻는다."
-  },
-  {
-    "id": 536,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "towel",
-    "pronunciation": "타월",
-    "meaning": "수건",
-    "example": "I need a clean towel.",
-    "translation": "깨끗한 수건이 필요하다."
   },
   {
     "id": 537,
@@ -2430,16 +1470,6 @@
     "translation": "세탁 세제를 샀다."
   },
   {
-    "id": 539,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "동사",
-    "word": "recycle",
-    "pronunciation": "리사이클",
-    "meaning": "재활용하다",
-    "example": "I recycle paper every week.",
-    "translation": "매주 종이를 재활용한다."
-  },
-  {
     "id": 540,
     "category": "주제별 필수 단어",
     "partOfSpeech": "동사",
@@ -2450,16 +1480,6 @@
     "translation": "쓰레기를 분리한다."
   },
   {
-    "id": 541,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "hospital",
-    "pronunciation": "하스피틀",
-    "meaning": "병원",
-    "example": "I went to the hospital.",
-    "translation": "병원에 갔다."
-  },
-  {
     "id": 542,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -2468,26 +1488,6 @@
     "meaning": "의원",
     "example": "There is a clinic near my house.",
     "translation": "집 근처에 의원이 있다."
-  },
-  {
-    "id": 543,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "doctor",
-    "pronunciation": "닥터",
-    "meaning": "의사",
-    "example": "I saw a doctor yesterday.",
-    "translation": "어제 진료를 받았다."
-  },
-  {
-    "id": 544,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "nurse",
-    "pronunciation": "너스",
-    "meaning": "간호사",
-    "example": "The nurse helped me.",
-    "translation": "간호사가 도와줬다."
   },
   {
     "id": 545,
@@ -2560,26 +1560,6 @@
     "translation": "점심 후 배가 아팠다."
   },
   {
-    "id": 552,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "pain",
-    "pronunciation": "페인",
-    "meaning": "통증",
-    "example": "I have pain in my back.",
-    "translation": "허리에 통증이 있다."
-  },
-  {
-    "id": 553,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "stress",
-    "pronunciation": "스트레스",
-    "meaning": "스트레스",
-    "example": "Music helps me reduce stress.",
-    "translation": "음악은 스트레스를 줄이는 데 도움이 된다."
-  },
-  {
     "id": 554,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -2598,16 +1578,6 @@
     "meaning": "봄",
     "example": "Flowers bloom in spring.",
     "translation": "봄에 꽃이 핀다."
-  },
-  {
-    "id": 556,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "summer",
-    "pronunciation": "서머",
-    "meaning": "여름",
-    "example": "I swim in summer.",
-    "translation": "여름에 수영한다."
   },
   {
     "id": 557,
@@ -2640,116 +1610,6 @@
     "translation": "밤에 기온이 내려갔다."
   },
   {
-    "id": 560,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "umbrella",
-    "pronunciation": "엄브렐러",
-    "meaning": "우산",
-    "example": "I carry an umbrella when it rains.",
-    "translation": "비가 올 때 우산을 들고 다닌다."
-  },
-  {
-    "id": 561,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "internet",
-    "pronunciation": "인터넷",
-    "meaning": "인터넷",
-    "example": "I use the internet every day.",
-    "translation": "매일 인터넷을 사용한다."
-  },
-  {
-    "id": 562,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "website",
-    "pronunciation": "웹사이트",
-    "meaning": "웹사이트",
-    "example": "I visit this website often.",
-    "translation": "이 웹사이트를 자주 방문한다."
-  },
-  {
-    "id": 563,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "application",
-    "pronunciation": "애플리케이션",
-    "meaning": "응용 프로그램",
-    "example": "I use a banking application.",
-    "translation": "은행 앱을 사용한다."
-  },
-  {
-    "id": 564,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "password",
-    "pronunciation": "패스워드",
-    "meaning": "비밀번호",
-    "example": "I forgot my password.",
-    "translation": "비밀번호를 잊었다."
-  },
-  {
-    "id": 565,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "screen",
-    "pronunciation": "스크린",
-    "meaning": "화면",
-    "example": "The screen is too bright.",
-    "translation": "화면이 너무 밝다."
-  },
-  {
-    "id": 566,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "keyboard",
-    "pronunciation": "키보드",
-    "meaning": "키보드",
-    "example": "I bought a new keyboard.",
-    "translation": "새 키보드를 샀다."
-  },
-  {
-    "id": 567,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "mouse",
-    "pronunciation": "마우스",
-    "meaning": "마우스",
-    "example": "I use a wireless mouse.",
-    "translation": "무선 마우스를 사용한다."
-  },
-  {
-    "id": 568,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "connection",
-    "pronunciation": "커넥션",
-    "meaning": "연결",
-    "example": "The internet connection is slow.",
-    "translation": "인터넷 연결이 느리다."
-  },
-  {
-    "id": 569,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "bank",
-    "pronunciation": "뱅크",
-    "meaning": "은행",
-    "example": "I went to the bank.",
-    "translation": "은행에 갔다."
-  },
-  {
-    "id": 570,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "ATM",
-    "pronunciation": "에이티엠",
-    "meaning": "현금자동입출금기",
-    "example": "There is an ATM near here.",
-    "translation": "이 근처에 ATM이 있다."
-  },
-  {
     "id": 571,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -2768,36 +1628,6 @@
     "meaning": "예금, 보증금",
     "example": "I made a deposit at the bank.",
     "translation": "은행에서 돈을 입금했다."
-  },
-  {
-    "id": 573,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "library",
-    "pronunciation": "라이브러리",
-    "meaning": "도서관",
-    "example": "I study at the library.",
-    "translation": "도서관에서 공부한다."
-  },
-  {
-    "id": 574,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "magazine",
-    "pronunciation": "매거진",
-    "meaning": "잡지",
-    "example": "I read a magazine on the train.",
-    "translation": "기차에서 잡지를 읽었다."
-  },
-  {
-    "id": 575,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "newspaper",
-    "pronunciation": "뉴스페이퍼",
-    "meaning": "신문",
-    "example": "My father reads the newspaper.",
-    "translation": "아버지는 신문을 읽으신다."
   },
   {
     "id": 576,
@@ -2828,26 +1658,6 @@
     "meaning": "전통",
     "example": "It is a family tradition.",
     "translation": "가족의 전통이다."
-  },
-  {
-    "id": 579,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "festival",
-    "pronunciation": "페스티벌",
-    "meaning": "축제",
-    "example": "I went to a local festival.",
-    "translation": "지역 축제에 갔다."
-  },
-  {
-    "id": 580,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "gift",
-    "pronunciation": "기프트",
-    "meaning": "선물",
-    "example": "I bought a gift for my mother.",
-    "translation": "어머니에게 줄 선물을 샀다."
   },
   {
     "id": 581,
@@ -2890,16 +1700,6 @@
     "translation": "예약을 확인하고 싶습니다."
   },
   {
-    "id": 585,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "동사",
-    "word": "order",
-    "pronunciation": "오더",
-    "meaning": "주문하다",
-    "example": "Can I order a coffee?",
-    "translation": "커피를 주문할 수 있나요?"
-  },
-  {
     "id": 586,
     "category": "주제별 필수 단어",
     "partOfSpeech": "동사",
@@ -2908,16 +1708,6 @@
     "meaning": "배달하다",
     "example": "Can you deliver it tomorrow?",
     "translation": "내일 배달해 주실 수 있나요?"
-  },
-  {
-    "id": 587,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "동사",
-    "word": "exchange",
-    "pronunciation": "익스체인지",
-    "meaning": "교환하다",
-    "example": "Can I exchange this shirt?",
-    "translation": "이 셔츠를 교환할 수 있나요?"
   },
   {
     "id": 588,
@@ -2960,46 +1750,6 @@
     "translation": "오늘 밤 이용 가능한 방이 있나요?"
   },
   {
-    "id": 592,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "형용사",
-    "word": "sorry",
-    "pronunciation": "사리",
-    "meaning": "미안한",
-    "example": "I'm sorry I'm late.",
-    "translation": "늦어서 미안합니다."
-  },
-  {
-    "id": 593,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "형용사",
-    "word": "broken",
-    "pronunciation": "브로큰",
-    "meaning": "고장 난",
-    "example": "My phone is broken.",
-    "translation": "휴대폰이 고장 났다."
-  },
-  {
-    "id": 594,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "형용사",
-    "word": "wrong",
-    "pronunciation": "롱",
-    "meaning": "잘못된",
-    "example": "I got the wrong order.",
-    "translation": "잘못된 주문을 받았다."
-  },
-  {
-    "id": 595,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "형용사",
-    "word": "correct",
-    "pronunciation": "커렉트",
-    "meaning": "올바른",
-    "example": "Is this the correct address?",
-    "translation": "이 주소가 맞나요?"
-  },
-  {
     "id": 596,
     "category": "주제별 필수 단어",
     "partOfSpeech": "명사",
@@ -3018,35 +1768,5 @@
     "meaning": "선택지",
     "example": "Do you have another option?",
     "translation": "다른 선택지가 있나요?"
-  },
-  {
-    "id": 598,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "jacket",
-    "pronunciation": "재킷",
-    "meaning": "재킷",
-    "example": "I bought a warm jacket.",
-    "translation": "따뜻한 재킷을 샀다."
-  },
-  {
-    "id": 599,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "jeans",
-    "pronunciation": "진즈",
-    "meaning": "청바지",
-    "example": "I wear jeans on weekends.",
-    "translation": "주말에 청바지를 입는다."
-  },
-  {
-    "id": 600,
-    "category": "주제별 필수 단어",
-    "partOfSpeech": "명사",
-    "word": "style",
-    "pronunciation": "스타일",
-    "meaning": "스타일",
-    "example": "I like this style.",
-    "translation": "이 스타일이 좋다."
   }
 ]

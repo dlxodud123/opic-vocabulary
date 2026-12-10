@@ -1,5 +1,4 @@
 const STORAGE_KEY = 'opic-vocabulary-state-v1';
-const WORD_COUNT = 305;
 let words = [];
 let state = null;
 let revealed = false;
@@ -118,14 +117,14 @@ async function start() {
   try {
     // GitHub's browser uploader stores selected files at repository root.
     // Read that published location first, then use the local development path.
-    let response = await fetch('./words.json?v=305');
+    let response = await fetch('./words.json?v=177');
     if (!response.ok || !response.headers.get('content-type')?.includes('application/json')) {
       response = await fetch('./data/words.json');
     }
     if (!response.ok) throw new Error('단어 데이터 파일을 찾을 수 없습니다.');
     words = await response.json();
     const uniqueIds = new Set(words.map((word) => word.id));
-    if (words.length !== WORD_COUNT || uniqueIds.size !== WORD_COUNT) throw new Error('단어 데이터 검증에 실패했습니다.');
+    if (words.length === 0 || uniqueIds.size !== words.length) throw new Error('단어 데이터 검증에 실패했습니다.');
     loadState(); saveState(); bindEvents(); render();
   } catch (error) {
     els.card.classList.remove('is-hidden');
