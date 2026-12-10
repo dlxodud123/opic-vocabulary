@@ -118,7 +118,7 @@ async function start() {
   try {
     // GitHub's browser uploader stores selected files at repository root.
     // Read that published location first, then use the local development path.
-    let response = await fetch('./words.json');
+    let response = await fetch('./words.json?v=305');
     if (!response.ok || !response.headers.get('content-type')?.includes('application/json')) {
       response = await fetch('./data/words.json');
     }
